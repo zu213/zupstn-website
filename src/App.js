@@ -28,6 +28,7 @@ import WalkAnywhere from './projects/large/WalkAnywhere.js';
 import ZachLang from './projects/large/ZachLang.js';
 import Projects from './projects/Projects.js';
 import Disco from './random/Disco.js';
+import SpotifyRouletteApp from './spotify-roulette-app/SpotifyRouletteApp.js';
 import { FruitLips, FruitLips2, FruitLips3, ShortStorey, SpotifyRouletteIframe, Squares, LLMCompare, BerkoLitterPick } from './submodules/submodules.js';
 import { BackButton, BackButtonProvider } from './util/BackButtons.js';
 import { BreadcrumbLink, BreadcrumbProvider, DropBreadcrumbs } from './util/Breadcrumbs.js';
@@ -40,7 +41,7 @@ import WalkAnywhereApp from './walkanywhere-app/WalkAnywhereApp.js';
 function App() {
   const { displayMask, MaskOverlay } = useMask();
 
-  const noFooter = ['/', '/me', '/fruit-lips', '/apple-interface', '/berko-litter-pick', '/shortstorey', '/spotify-roulette-demo', '/walkanywhere-app'];
+  const noFooter = ['/', '/me', '/fruit-lips', '/apple-interface', '/berko-litter-pick', '/shortstorey', '/spotify-roulette-demo', '/walkanywhere-app', '/spotify-roulette-app'];
   const [galleryTableView, setGalleryTableView] = useState(false);
 
   const location = useLocation();
@@ -100,6 +101,7 @@ function App() {
             <Route path='/spotify-roulette-demo' element={<SpotifyRouletteIframe/>} />
             <Route path='/disco' element={<Disco/>} />
             <Route path='/walkanywhere-app' element={<WalkAnywhereApp/>} />
+            <Route path='/spotify-roulette-app' element={<SpotifyRouletteApp/>} />
             {largeProjects.map(project => 
               <Route key={project.route} path={`/${project.route}`} element={<project.page displayMask={displayMask} isIOS={isIOS} />} />
             )}

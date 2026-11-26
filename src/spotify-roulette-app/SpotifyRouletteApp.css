@@ -1,0 +1,32 @@
+.wa-app.sr-app {
+  --wa-green: #1ed760;
+  --wa-green-dark: #3ecf6e;
+  --wa-green-tint: #121a14;
+  --wa-border: #1f2b22;
+  --wa-text: #e6ece7;
+  --wa-muted: #8b978e;
+
+  background: #0a0c0a;
+}
+
+.sr-app .wa-nav {
+  background: rgb(10 12 10 / 90%);
+}
+
+.sr-app .wa-hero {
+  background: radial-gradient(ellipse at top, #12351f, #0a0c0a 70%);
+}
+
+.sr-app .wa-card {
+  border: 1px solid var(--wa-border);
+}
+
+.sr-app .wa-screens {
+  grid-template-columns: repeat(5, 1fr);
+}
+
+@media (width <= 640px) {
+  .sr-app .wa-screens {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}

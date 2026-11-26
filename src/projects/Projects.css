@@ -72,7 +72,16 @@
   vertical-align: top;
 }
 
-.project-video {
+.project-text-wide {
+  padding-top: 2vw;
+}
+
+.fifth-width {
+  width: 18%;
+}
+
+.project-video,
+.project-text-wide {
   width: 80%;
   margin: 1vw auto;
 }
@@ -224,7 +233,8 @@
 }
 
 @media only screen and (width <= 600px) {
-  .project-video {
+  .project-video,
+  .project-text-wide {
     width: 95%;
   }
 
