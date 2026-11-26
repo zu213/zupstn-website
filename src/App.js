@@ -74,7 +74,7 @@ function App() {
   return(
     <div id="all" className='app'>
       {MaskOverlay()}
-      {location.pathname === '/me' && <NoiseBackground />}
+      {location.pathname === '/gallery' && <NoiseBackground />}
       <BreadcrumbProvider>
         <BackButtonProvider>
           <BackButton />
